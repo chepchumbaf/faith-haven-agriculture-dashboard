@@ -1,0 +1,8 @@
+Region,Soil_pH,Tested_Crop,Yield_Kg_Per_Acre,Adaptation_Strategy,Financial_Grant_Eligible
+Rift Valley,5.5,Maize,1200,Mulching,Yes
+Eastern,6.8,Sorghum,1800,Drought-Resistant Seed,Yes
+Nyanza,6.2,Beans,950,Intercropping,No
+Coast,7.5,Cassava,2100,Drip Irrigation,Yes
+Central,5.2,Maize,800,Organic Composting,No
+Rift Valley,5.8,Beans,1100,Intercropping,Yes
+Eastern,6.5,Sorghum,1950,Drought-Resistant Seed,Yes
